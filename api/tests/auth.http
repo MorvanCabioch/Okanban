@@ -1,0 +1,27 @@
+### Register user
+POST http://localhost:3000/auth/register
+Content-Type: application/json
+
+{
+    "username": "admin",
+    "password": "123456789",
+    "role_id": 2
+}
+
+
+### Login user
+POST http://localhost:3000/auth/login
+Content-Type: application/json
+
+{
+    "username": "admin",
+    "password": "123456789"
+}
+
+### Get user info
+GET http://localhost:3000/auth/me
+Content-Type: application/json
+
+{
+    "username": "admin"
+}
